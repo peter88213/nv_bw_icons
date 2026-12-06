@@ -1,14 +1,14 @@
-[Project homepage](https://github.com/peter88213/nv_bw_icons) > Instructions for use
+[Home](https://peter88213.github.io/novelibre-en/) > [nv_bw_icons plugin](../) > User guide
 
 --- 
 
-A [novelibre](https://github.com/peter88213/novelibre/) plugin. 
+A [novelibre](https://peter88213.github.io/novelibre-en/) plugin. 
 
 ---
 
 # Installation
 
-If [novelibre](https://github.com/peter88213/novelibre/) is installed, the setup script *setup.py* installs the *nv_bw_icons* plugin in the *novelibre* plugin directory.
+If [novelibre](https://peter88213.github.io/novelibre-en/) is installed, the setup script *setup.py* installs the *nv_bw_icons* plugin in the *novelibre* plugin directory.
 
 
 ---
